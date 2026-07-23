@@ -625,9 +625,10 @@ section h2 {
   }
 
   .advisory-table td:not(:first-child) {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     align-items: center;
+    text-align: center;
   }
 
   .advisory-table td:not(:first-child)::before {
@@ -641,85 +642,6 @@ section h2 {
 
   .advisory-table td.status-danger,
   .advisory-table td.status-ok {
-    font-size: 1.1rem;
-  }
-}
-
-/* ---------------- Dark mode ---------------- */
-
-@media (prefers-color-scheme: dark) {
-  body {
-    background: #081b22;
-    color: #e6f1f3;
-  }
-
-  .ripple-layer {
-    background: radial-gradient(circle at 15% 20%, rgba(15, 127, 168, 0.22), transparent 45%),
-    radial-gradient(circle at 85% 10%, rgba(5, 150, 111, 0.2), transparent 40%),
-    radial-gradient(circle at 50% 90%, rgba(0, 0, 0, 0.35), transparent 50%);
-  }
-
-  .advisory {
-    background: #081b22;
-  }
-
-  .resources {
-    background: linear-gradient(180deg, #081b22, #0b2830);
-  }
-
-  .advisory-card,
-  .resource-card {
-    background: #10262d;
-    color: #e6f1f3;
-    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
-  }
-
-  .advisory-note {
-    background: #0a1e24;
-  }
-
-  .advisory-table th {
-    background: #0a3644;
-  }
-
-  .advisory-table tbody tr:nth-child(even) {
-    background: #0d2029;
-  }
-
-  @media (max-width: 640px) {
-    .advisory-table tr,
-    .advisory-table tbody tr:nth-child(even) {
-      background: #10262d;
-      border-color: rgba(255, 255, 255, 0.12);
-    }
-
-    .advisory-table td:first-child {
-      border-bottom-color: rgba(255, 255, 255, 0.12);
-    }
-
-    .advisory-table td:not(:first-child)::before {
-      color: #9fbac2;
-    }
-  }
-
-  .resource-card p,
-  .section-note,
-  .advisory-updated,
-  .table-footnote {
-    color: #9fbac2;
-  }
-
-  section h2,
-  .resource-card h3,
-  .advisory-table td:first-child {
-    color: #e6f1f3;
-  }
-
-  .advisory-table tbody tr:not(:last-child) td {
-    border-bottom-color: rgba(255, 255, 255, 0.1);
-  }
-
-  .site-footer {
-    background: #05141a;
+    font-size: 1.15rem;
   }
 }
