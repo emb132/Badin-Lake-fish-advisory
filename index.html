@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Badin Lake Fish Consumption Advisory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800;9..144,900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Decorative water ripple background -->
+  <div class="ripple-layer" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-icon">
+          <img src="assets/images/YRK_Logo_transparent.png" alt="Yadkin Riverkeeper logo" />
+        </span>
+        <div class="brand-text">
+          <span class="brand-title">Yadkin Riverkeeper</span>
+          <span class="brand-sub">Fish Consumption Advisory</span>
+        </div>
+      </div>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#advisory">Advisory</a>
+        <a href="#resources">Resources</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO / SIGN FACE -->
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">Fish Advisory Notice for Badin Lake</p>
+        <h1>It is Your Right to Know</h1>
+        <p class="hero-lede">
+          This site provides access to information and resources regarding the Fish Consumption Advisory in Badin Lake.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#advisory">View Advisory</a>
+          <a class="btn btn-ghost" href="#resources">Public Resources</a>
+        </div>
+      </div>
+      <div class="hero-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path d="M0,64 C240,120 480,0 720,32 C960,64 1200,120 1440,64 L1440,120 L0,120 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ADVISORY DETAILS -->
+    <section id="advisory" class="advisory">
+      <div class="section-inner">
+        <h2>Summary of Badin Lake Advisory</h2>
+        <p class="section-note">
+          Blue Catfish, Channel Catfish, Flathead Catfish, and Largemouth Bass have elevated levels of mercury and PCBs. Follow the
+          <a href="https://epi.dph.ncdhhs.gov/oee/fish/index.html" target="_blank" rel="noopener">NC DHHS</a>
+          consumption guidelines for these fish.
+        </p>
+
+        <div class="advisory-card">
+          <div class="advisory-card-header">
+            <span class="badge badge-caution">Badin Lake Advisory</span>
+            <span class="advisory-updated">July 16th, 2026</span>
+          </div>
+          <p class="advisory-note">Vulnerable populations include pregnant women, breastfeeding women, women trying to get pregnant, and children under 15 years old.</p>
+
+          <div class="table-scroll">
+          <table class="advisory-table">
+            <caption class="sr-only">Sample species advisory table</caption>
+            <thead>
+              <tr>
+                <th scope="col">Species</th>
+                <th scope="col">General Population</th>
+                <th scope="col">Vulnerable Population</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Species">Blue Catfish</td>
+                <td data-label="General Population">1 meal / month</td>
+                <td data-label="Vulnerable Population" class="status-danger">Do Not Eat</td>
+              </tr>
+              <tr>
+                <td data-label="Species">Channel Catfish</td>
+                <td data-label="General Population">1 meal / week</td>
+                <td data-label="Vulnerable Population" class="status-danger">Do Not Eat</td>
+              </tr>
+              <tr>
+                <td data-label="Species">Flathead Catfish</td>
+                <td data-label="General Population">1 meal / week</td>
+                <td data-label="Vulnerable Population" class="status-danger">Do Not Eat</td>
+              </tr>
+              <tr>
+                <td data-label="Species">Largemouth Bass</td>
+                <td data-label="General Population">1 meal / month</td>
+                <td data-label="Vulnerable Population" class="status-danger">Do Not Eat</td>
+              </tr>
+              <tr>
+                <td data-label="Species">Bluegill / Sunfish</td>
+                <td data-label="General Population">Unlimited</td>
+                <td data-label="Vulnerable Population" class="status-ok">Unlimited</td>
+              </tr>
+            </tbody>
+          </table>
+          </div>
+          <p class="table-footnote">One meal is about a 6 oz. fillet (roughly the size and thickness of your palm.)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PUBLIC RESOURCE LINKS -->
+    <section id="resources" class="resources">
+      <div class="section-inner">
+        <h2>Public Resources</h2>
+        <p class="section-note">For more information about Badin Lake and the fish advisory, check out the following links.</p>
+
+        <div class="card-grid">
+
+          <a class="resource-card" href="https://yadkinriverkeeper.org/" target="_blank" rel="noopener">
+            <span class="resource-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 9c1.5-2 3.5-2 5 0s3.5 2 5 0 3.5-2 5 0 3.5 2 5 0"/>
+                <path d="M2 15c1.5-2 3.5-2 5 0s3.5 2 5 0 3.5-2 5 0 3.5 2 5 0"/>
+              </svg>
+            </span>
+            <h3>Yadkin Riverkeeper</h3>
+            <p>Monitoring and protecting Badin Lake and the greater Yadkin-Pee Dee River Basin.</p>
+            <span class="resource-link">yadkinriverkeeper.org &rarr;</span>
+          </a>
+
+          <a class="resource-card" href="https://experience.arcgis.com/experience/470cb0bb993a47969f065e6087282286/" target="_blank" rel="noopener">
+            <span class="resource-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 8v8M8 12h8"/>
+              </svg>
+            </span>
+            <h3>NC DHHS Fish Advisories</h3>
+            <p>Official statewide fish consumption advisories from the NC Department of Health and Human Services, Division of Public Health.</p>
+            <span class="resource-link">epi.dph.ncdhhs.gov &rarr;</span>
+          </a>
+
+          <a class="resource-card" href="https://www.deq.nc.gov/about/divisions/waste-management/hazardous-waste-section/alcoa-badin-business-park-information" target="_blank" rel="noopener">
+            <span class="resource-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3c3.5 4.5 6 8 6 11a6 6 0 0 1-12 0c0-3 2.5-6.5 6-11Z"/>
+              </svg>
+            </span>
+            <h3>NC Dept. of Environmental Quality</h3>
+            <p>Alcoa-Badin Business Park operations contaminated Badin Lake with PCBs and other chemicals, resulting in the fish advisory in place today.</p>
+            <span class="resource-link">deq.nc.gov &rarr;</span>
+          </a>
+
+          <a class="resource-card" href="https://www.yadkinriverkeeper.org/news/badin-lake-sampling" target="_blank" rel="noopener">
+            <span class="resource-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M3 12h18M12 3c2.5 2.5 4 5.5 4 9s-1.5 6.5-4 9c-2.5-2.5-4-5.5-4-9s1.5-6.5 4-9Z"/>
+              </svg>
+            </span>
+            <h3>Badin Lake Water Sampling</h3>
+            <p>Yadkin Riverkeeper's ongoing water sampling and reporting on Badin Lake contamination.</p>
+            <span class="resource-link">yadkinriverkeeper.org &rarr;</span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / REPORT -->
+    <section id="contact" class="contact">
+      <div class="section-inner contact-inner">
+        <h2>Have any other questions?</h2>
+        <p>
+          Contact Yadkin Riverkeeper.
+        </p>
+        <a class="btn btn-primary" href="https://yadkinriverkeeper.org/contact/" target="_blank" rel="noopener">
+          Contact Us
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Presented by Yadkin Riverkeeper</p>
+      <p>Protecting your right to know.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
